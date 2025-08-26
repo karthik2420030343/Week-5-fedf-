@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <script>
+    // 1. Simple function
+    function normalFunc() {
+      document.write("Normal Function<br>");
+    }
+    normalFunc();
+
+    // 2. Function with return
+    function returnFunc() {
+      return "Function with return";
+    }
+    document.write(returnFunc() + "<br>");
+
+    // 3. Function with parameter
+    function paramFunc(name) {
+      document.write("Hello " + name + "<br>");
+    }
+    paramFunc("Kranthi");
+
+    // 4. Arrow function
+    let arrowFunc = () => {
+      document.write("Arrow Function<br>");
+    };
+    arrowFunc();
+  </script>
+</body>
+</html>

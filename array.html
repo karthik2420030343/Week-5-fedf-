@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+  <script>
+    // Const array (can modify elements, but not reassign)
+    const arr = [10, 20, 30];
+    arr[0] = 100;   // modify
+    arr[3] = 400;   // add new
+    document.write(arr + "<br>");
+
+    // Const object (can modify/add properties, but not reassign)
+    const obj = { frontend: "React", backend: "Node" };
+    obj.database = "MongoDB";   // add new
+    obj.frontend = "ReactJS";   // modify
+
+    // Destructuring
+    let { frontend, backend, database } = obj;
+    document.write(frontend + "<br>" + backend + "<br>" + database);
+  </script>
+</body>
+</html>
